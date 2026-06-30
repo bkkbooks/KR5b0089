@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5b0089/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5b0089/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 上清紫精君皇初紫靈道君洞房上經
+  date: '2015-08-28 23:49:18.294845'
+  source:
+    repository: kanripo
+    path: KR5b0089
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0089_000-ZTDZ.yaml, hash: 'sha256:c768a3ecb0c337dd14747cf0a27a3ed3e9c094bf1d69bdf3c714e0f2fe250278'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0089_000-ZTDZ.markers.yaml, hash: 'sha256:24d4f083d7805eb289f5c421532f896fb4bf7bbc60cccbf9f82f6ef103eb4991'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0089_SJB_000-060546b
+    span:
+    - body
+    - 0
+    - 5916
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:0b5e0cf18d8b1a300a6d124d1e74a12a186b2d1c0215c10eb66c3455ce463cc1
